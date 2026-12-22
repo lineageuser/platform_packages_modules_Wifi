@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian translations of strings that have none upstream -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="wifi_softap_user_switch_title">Точка доступа отключена</string>
+    <string name="wifi_softap_user_switch_summary_with_settings">Точка доступа отключена после смены пользователя. Нажмите, чтобы изменить.</string>
+</resources>
